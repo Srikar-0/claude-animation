@@ -1,0 +1,21 @@
+Lay a bare internet cable on the seabed, and one ship's anchor snaps it in half. And the glass inside is as thin as a hair. So how does it survive down there for twenty-five years?
+
+Start with the glass. It carries the internet as flashes of light. But one sharp bend and the light leaks out. So engineers float the fibres in soft jelly, and seal them inside a copper tube.
+
+Now send the light across an ocean. After about sixty kilometres, most of it is gone. So every sixty kilometres, they add a metal tube that makes the light bright again. That's a repeater.
+
+But a repeater needs power, and there's no socket at the bottom of the sea. So the copper tube gets a second job. Stations on the shore push thousands of volts straight down the cable.
+
+Next, you have to lay it. A ship coils thousands of kilometres of cable in its belly, and lets it sink behind. Pull it too tight, and it hangs between two underwater hills until it wears through. So the ship feeds out a little extra, and the cable follows every bump. That's slack.
+
+Out in the deep, almost nothing touches it. So the cable is only as thick as a garden hose. And the sharks? They're almost never the problem.
+
+We are. Closer to land, fishing gear and anchors cause most of the breaks. So engineers wrap the cable in steel. But a big anchor can still drag it. So near the shore, a plough digs a trench and buries it. Now the anchor slides right over the top.
+
+Then, the seabed itself moves. An underwater landslide rips the cable apart, and the light stops dead.
+
+So engineers fire a pulse of light down the broken line. It bounces back from the break, and the echo tells them how far away it is. A repair ship drags a hook along the bottom, and pulls up one end, then the other. On deck, they melt the glass back together, one hair at a time. Then they lower it back into the dark.
+
+That happens more than a hundred times a year, and you almost never notice, because your data just takes another cable.
+
+So right now, this video may be crossing an ocean, through a garden hose full of glass. And somewhere up there, a ship is dropping its anchor.

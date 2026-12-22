@@ -113,6 +113,7 @@ class Look:
         self.ink = flat("ink", INK)
         self.ink.use_backface_culling = True
         self.ink.use_backface_culling_shadow = True
+        self.inkline = flat('inkline', INK)
         self.lines = []
 
     def add(self, name, mesh, color="#FFFFFF", at=(0, 0, 0), rot=(0, 0, 0), scale=1, line=1.0, mat=None,
@@ -170,6 +171,15 @@ class Camera:
         bpy.context.scene.camera = self.o
         self.stops = stops
 
+    loop_end = None        # set to the duration to make the last frame's drift match the first
+
+    def drift(self, t):
+        d = (math.sin(t * .8), math.sin(t * 1.1 + 1))
+        if self.loop_end:
+            k = ease(t, self.loop_end - 3, self.loop_end)
+            d = (lerp(d[0], 0, k), lerp(d[1], math.sin(1), k))
+        return d
+
     def update(self, t, shake=0.0):
         S = self.stops
         i = max([k for k, s in enumerate(S) if s[0] <= t] or [0])
@@ -177,7 +187,9 @@ class Camera:
         k = smooth(ramp(t, a[0], b[0])) if b is not a else 0
         tg = Vector(a[1]).lerp(Vector(b[1]), k)
         dist = math.exp(lerp(math.log(a[2]), math.log(b[2]), k))
-        yaw, pitch = lerp(a[3], b[3], k) + 1.6 * math.sin(t * .8), lerp(a[4], b[4], k) + .7 * math.sin(t * 1.1 + 1)
+        d = self.drift(t)
+        yaw, pitch = lerp(a[3], b[3], k) + 1.6 * d[0], lerp(a[4], b[4], k) + .7 * d[1]
+        self.target, self.dist = tg, dist
         if shake:
             tg += Vector((math.sin(t * 71), 0, math.sin(t * 93 + 1))) * shake * dist * .01
         R = Matrix.Rotation(math.radians(yaw), 4, "Z") @ Matrix.Rotation(math.radians(90 - pitch), 4, "X")
