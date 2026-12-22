@@ -1,0 +1,257 @@
+{
+  "name": "shirusekaii-3d-explainer",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/shorts/YvYVW94Y8NI",
+      "views": 16922286,
+      "duration_s": 123.5
+    },
+    {
+      "url": "https://www.youtube.com/shorts/27R5Ndf1dkQ",
+      "views": 4744306,
+      "duration_s": 127.8
+    },
+    {
+      "url": "https://www.youtube.com/shorts/QCM2H3T4ooA",
+      "views": 3500040,
+      "duration_s": 127.5
+    }
+  ],
+  "format": {
+    "aspect": "9:16",
+    "resolution": "1080x1920",
+    "fps": 60,
+    "duration_s": [
+      123,
+      128
+    ]
+  },
+  "script": {
+    "archetype": "problem-chain explainer",
+    "variants": [
+      "survival story",
+      "why can't you just X",
+      "build it yourself"
+    ],
+    "word_count": [
+      385,
+      420
+    ],
+    "hook": {
+      "first_word_s": 0.0,
+      "words_first_3s": [
+        10,
+        15
+      ],
+      "visual": "dramatic event already moving at frame 1"
+    },
+    "language": {
+      "wpm_talking": [
+        198,
+        219
+      ],
+      "words_per_sentence": [
+        9.7,
+        12.8
+      ],
+      "longest_pause_s": 0.58
+    },
+    "cta": {
+      "type": "links in bio, follow, or none",
+      "max_s": 5,
+      "position": "last"
+    },
+    "template": [
+      "Hook: threat, naive question or too-simple recipe",
+      "Obvious answer fails",
+      "Fix, then what the fix breaks (repeat 4-8x)",
+      "Everyday analogy at the hardest idea",
+      "Biggest threat near 75-80%",
+      "Everything combined, back to the opening frame",
+      "One-line close, short CTA"
+    ]
+  },
+  "pacing": {
+    "hard_cuts": [
+      0,
+      0,
+      7
+    ],
+    "problem_every_s": [
+      10,
+      15
+    ],
+    "still_quarter_seconds_pct_max": 0.6
+  },
+  "shots": {
+    "worlds_per_video": [
+      1,
+      2
+    ],
+    "compositions": [
+      "side-on cutaway",
+      "three-quarter hero",
+      "macro mechanism",
+      "wide pull-back",
+      "top-down",
+      "low angle on character"
+    ],
+    "camera": {
+      "type": "virtual, continuous",
+      "flight_s": 1.4,
+      "easing": "slow settle"
+    }
+  },
+  "editing": {
+    "transitions": [
+      "camera flight",
+      "white-out",
+      "pull out of macro",
+      "day/night lighting change",
+      "hard cut (Turbine only)"
+    ]
+  },
+  "motion": {
+    "elements": [
+      {
+        "name": "caption word",
+        "in": {
+          "type": "scale up from about 85%",
+          "frames": 6,
+          "overshoot_pct": 0
+        },
+        "out": {
+          "type": "replaced"
+        }
+      },
+      {
+        "name": "concept label",
+        "in": {
+          "type": "word-by-word fade",
+          "frames": 11
+        },
+        "stagger_frames": 8,
+        "out": {
+          "type": "word-by-word fade"
+        }
+      }
+    ]
+  },
+  "type": {
+    "font_match": "Archivo Black / Archivo Expanded ExtraBold (match, not confirmed)",
+    "captions": {
+      "used_in": "Fox",
+      "words": 1,
+      "hold_s": 0.27,
+      "y_centre_pct": 68.8,
+      "sync_vs_voice_s": -0.135,
+      "fill": "#FEFCFD",
+      "stroke": "#1F1716",
+      "case": "sentence"
+    },
+    "labels": {
+      "used_in": "GPU, Turbine",
+      "words": [
+        1,
+        5
+      ],
+      "y_centre_pct": [
+        15,
+        17,
+        70
+      ],
+      "fill": "#1C1D1C",
+      "danger": "#D13F39",
+      "case": "lower"
+    }
+  },
+  "colour": {
+    "render": "toon-shaded 3D, black outlines, flat shadows, faint brush texture",
+    "codes": {
+      "lime": "being named",
+      "red": "wrong or failing",
+      "blue": "air, water, cool",
+      "gold": "warmth"
+    },
+    "palettes": {
+      "fox": [
+        "#906446",
+        "#6C4C3B",
+        "#4C2A1B",
+        "#BC875B",
+        "#3A542E",
+        "#779B48"
+      ],
+      "gpu": [
+        "#D0DAD8",
+        "#D7C6A7",
+        "#8EAEC3",
+        "#ABACB0"
+      ],
+      "turbine": [
+        "#D4DBDB",
+        "#A5DC62",
+        "#87B2EB",
+        "#919593"
+      ]
+    }
+  },
+  "sound": {
+    "lufs_mix": [
+      -18.3,
+      -17.0
+    ],
+    "background_vs_voice_db": [
+      -19.8,
+      -16.9
+    ],
+    "voice": "one male narrator; synthetic or not unknown",
+    "music": {
+      "bed": "quiet pulsing electronic, tense but inspiring",
+      "coverage_pct": [
+        95,
+        99
+      ],
+      "accent_every_s": 2.0
+    },
+    "sfx_confident": {
+      "fox": 3,
+      "gpu": 0,
+      "turbine": 14
+    }
+  },
+  "packaging": {
+    "title_pattern": "one curiosity question + 1-2 emoji"
+  },
+  "confidence": {
+    "measured": [
+      "format",
+      "script.language",
+      "script.hook.first_word_s",
+      "pacing.still_quarter_seconds_pct_max",
+      "type.captions.hold_s",
+      "colour.palettes",
+      "sound.lufs_mix",
+      "sound.background_vs_voice_db"
+    ],
+    "seen": [
+      "pacing.hard_cuts",
+      "shots",
+      "editing",
+      "motion.elements",
+      "colour.codes",
+      "colour.render"
+    ],
+    "inferred": [
+      "type.font_match",
+      "script.template",
+      "script.variants",
+      "pacing.problem_every_s"
+    ],
+    "heard": [
+      "sound.voice",
+      "sound.music",
+      "sound.sfx_confident"
+    ]
+  }
+}
